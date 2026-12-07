@@ -1,0 +1,15 @@
+# Local environments
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data and large artifacts
+data/*.csv
+data/*.zip
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+outputs/checkpoints/
